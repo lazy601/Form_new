@@ -140,7 +140,9 @@ input[type="submit"]:hover {
         });
 
         document.getElementById('submitBtn').addEventListener('click', function () {
-            var valid = true;
+        document.getElementById("msg").style.display = "block";
+          var valid = true;
+        
 
             var name = document.getElementById('name').value.trim();
             if (name === '') {
